@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Lucas Ferreira! 👋
 
-<!--
-**lucas-ferre/lucas-ferre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Data Science** undergraduate student at the **Federal University of Ceará (UFC)**, combined with a strong technical background in **Computer Networking**. 
 
-Here are some ideas to get you started:
+My goal is to bridge the gap between robust network infrastructure and advanced data analytics, applying statistical modeling, machine learning, and data engineering techniques to solve complex problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌌 Areas of Interest & Expertise
+* **Data Science:** Statistical Modeling, Probability Models, and Exploratory Data Analysis (EDA).
+* **Software & Web Dev:** Dashboard development, data visualization, and automation scripts.
+* **Infrastructure:** Network architecture, routing protocols, and IT infrastructure planning.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Technologies & Frameworks |
+| :--- | :--- |
+| **Languages** | Python, R, SQL, C# |
+| **Data & Analytics** | Pandas, NumPy, Scikit-Learn, Streamlit |
+| **Infrastructure & Tools** | Git & GitHub, Linux, Network Protocols, Unity, N8N |
+
+---
+
+### 📫 Connect with me
+* **LinkedIn:** [www.linkedin.com/in/lucasferreirassilva]
+* **Email:** [lucasgit10.git@gmail.com]
+  
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LucasFerreSilva&show_icons=true&theme=tokyonight" alt="Lucas's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasFerreSilva&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
