@@ -3,7 +3,7 @@ name: Generate Skills Radar
 on:
   push:
     paths:
-      - 'gerador.py'
+      - 'scripts/generate_radar.py'
   workflow_dispatch:
 
 jobs:
