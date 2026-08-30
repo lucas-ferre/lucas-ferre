@@ -2,8 +2,11 @@ name: Generate Skills Radar
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'scripts/generate_radar.py'
+      - '.github/workflows/update-radar.yml'
   workflow_dispatch:
 
 jobs:
