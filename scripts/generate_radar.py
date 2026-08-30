@@ -32,8 +32,9 @@ plt.xticks(angles[:-1], categories, color='#FDBA74', size=11, weight='bold')
 ax.set_rlabel_position(0)
 plt.yticks([2, 4, 6, 8, 10], ["", "", "", "", ""], color="none")
 plt.ylim(0, 10)
-ax.spines['polar'].set_color('rgba(255,255,255,0.2)')
-ax.grid(color='rgba(255,255,255,0.15)', linestyle='--', linewidth=0.8)
+
+ax.spines['polar'].set_color((1, 1, 1, 0.2))
+ax.grid(color=(1, 1, 1, 0.15), linestyle='--', linewidth=0.8)
 
 os.makedirs('assets', exist_ok=True)
 plt.savefig('assets/radar-dark.svg', transparent=True, bbox_inches='tight')
