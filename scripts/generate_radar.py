@@ -11,7 +11,7 @@ categories = [
     'Networks &\nInfra (Linux)', 
     'Databases\n& SQL'
 ]
-values = [9.0, 8.5, 7.5, 8.0, 8.5, 7.5]
+values = [8.0, 8.0, 8.5, 7.5, 8.5, 8.5]
 values += values[:1]
 
 N = len(categories)
