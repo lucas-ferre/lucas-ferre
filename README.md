@@ -26,39 +26,34 @@ dashboards, and deploying them on reliable infrastructure.
 ## Featured Projects
 
 ### [NuvemLab](https://github.com/lucas-ferre/NuvemLab)
-
 A web application and REST API built to explore backend development,
 containerization, persistence, and cloud deployment concepts.
 
 **Technologies:** Python · FastAPI · Docker · SQLite
 
 ### [Intelligent Emergency Triage System](https://github.com/lucas-ferre/Sistema-Inteligente-de-Triagem-em-Pronto-Socorro)
-
 An academic Artificial Intelligence project exploring how intelligent
 systems can support prioritization decisions in emergency care.
 
 **Focus:** Artificial Intelligence · Data Analysis · Decision Support
 
 ### [Applied Statistical Inference](https://github.com/lucas-ferre/Trabalho_Aplicado-Inferencia-Estatistica)
-
 An applied statistics project focused on exploratory analysis,
 inferential methods, assumptions, and interpretation of results.
 
 **Focus:** Statistical Inference · Exploratory Data Analysis · Python
 
 ### [Socket-Based Distributed Processes](https://github.com/lucas-ferre/projeto_socket)
-
 A distributed-processes project focused on socket-based communication
 and networked applications.
 
 **Technologies:** Python · Sockets · Distributed Systems
 
-## Areas of Focus
+## Technical Proficiency & Focus
 
-- **Data Science:** Statistical modeling, probability, inferential methods, and exploratory data analysis.
-- **Machine Learning:** Model development, evaluation, and application to practical problems.
-- **Data Applications:** APIs, dashboards, data visualization, and automation.
-- **Networks & Infrastructure:** Network architecture, communication protocols, Linux, containers, and deployment concepts.
+<div align="center">
+  <img src="https://quickchart.io/chart?c={type:'radar',data:{labels:['Data Science','Statistical Inference','Machine Learning','APIs %26 Backend','Networks %26 Infra','Databases %26 SQL'],datasets:[{label:'Proficiency',data:[9,8.5,7.5,8,8.5,7.5],backgroundColor:'rgba(253,186,116,0.25)',borderColor:'%23FDBA74',pointBackgroundColor:'%23FDBA74',borderWidth:2}]},options:{scales:{r:{angleLines:{color:'rgba(255,255,255,0.1)'},grid:{color:'rgba(255,255,255,0.1)'},pointLabels:{color:'%23FDBA74',font:{size:11,weight:'bold'}},ticks:{display:false,max:10,min:0}}},plugins:{legend:{display:false}}}}" width="460" alt="Technical Radar Chart" />
+</div>
 
 ## Technical Toolkit
 
