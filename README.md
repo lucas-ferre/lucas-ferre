@@ -1,18 +1,9 @@
 # Welcome to my GitHub profile!
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com/?lines=Hello%2C+my+name+is+Lucas.;I%27m+a+developer+and+a+Data+Science+student+at+UFC.;Nice+to+meet+you%21&amp;size=23&amp;duration=2800&amp;pause=1000&amp;color=FDBA74&amp;background=431407&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=70"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.demolab.com/?lines=Hello%2C+my+name+is+Lucas.;I%27m+a+developer+and+a+Data+Science+student+at+UFC.;Nice+to+meet+you%21&amp;size=23&amp;duration=2800&amp;pause=1000&amp;color=9A3412&amp;background=FFF7ED&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=70"
-  >
-  <img
-    alt="Hello, my name is Lucas. I'm a developer and a Data Science student at UFC. Nice to meet you!"
-    src="https://readme-typing-svg.demolab.com/?lines=Hello%2C+my+name+is+Lucas.;I%27m+a+developer+and+a+Data+Science+student+at+UFC.;Nice+to+meet+you%21&amp;size=23&amp;duration=2800&amp;pause=1000&amp;color=9A3412&amp;background=FFF7ED&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=70"
-  >
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-dark.svg" width="100%" alt="Header Banner" />
 </picture>
 
 I am a **Data Science undergraduate** at the
