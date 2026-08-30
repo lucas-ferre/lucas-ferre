@@ -52,7 +52,7 @@ and networked applications.
 ## Technical Proficiency & Focus
 
 <div align="center">
-  <img src="https://quickchart.io/chart?c={type:'radar',data:{labels:['Data Science','Statistical Inference','Machine Learning','APIs %26 Backend','Networks %26 Infra','Databases %26 SQL'],datasets:[{label:'Proficiency',data:[9,8.5,7.5,8,8.5,7.5],backgroundColor:'rgba(253,186,116,0.25)',borderColor:'%23FDBA74',pointBackgroundColor:'%23FDBA74',borderWidth:2}]},options:{scales:{r:{angleLines:{color:'rgba(255,255,255,0.1)'},grid:{color:'rgba(255,255,255,0.1)'},pointLabels:{color:'%23FDBA74',font:{size:11,weight:'bold'}},ticks:{display:false,max:10,min:0}}},plugins:{legend:{display:false}}}}" width="460" alt="Technical Radar Chart" />
+  <img src="./assets/radar-dark.svg" width="460" alt="Technical Focus Radar" />
 </div>
 
 ## Technical Toolkit
