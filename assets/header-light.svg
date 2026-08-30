@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="100%" height="120">
+  <defs>
+    <linearGradient id="waveLight1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FED7AA" />
+      <stop offset="50%" stop-color="#FDBA74" />
+      <stop offset="100%" stop-color="#FED7AA" />
+    </linearGradient>
+
+    <linearGradient id="waveLight2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.6" />
+    </linearGradient>
+
+    <style>
+      .bg { fill: #FFF7ED; rx: 12px; }
+      
+      .wave-1 {
+        fill: url(#waveLight1);
+        animation: moveWave1 12s linear infinite alternate;
+      }
+      .wave-2 {
+        fill: url(#waveLight2);
+        animation: moveWave2 8s linear infinite alternate;
+      }
+
+      @keyframes moveWave1 {
+        0% { transform: translate(-80px, 0px); }
+        100% { transform: translate(0px, 10px); }
+      }
+      @keyframes moveWave2 {
+        0% { transform: translate(0px, 5px); }
+        100% { transform: translate(-100px, -5px); }
+      }
+
+      .typing-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #7C2D12;
+        filter: drop-shadow(0px 1px 2px rgba(255,255,255,0.8));
+      }
+
+      .line-1 { animation: cycleText1 9s infinite; }
+      .line-2 { animation: cycleText2 9s infinite; }
+      .line-3 { animation: cycleText3 9s infinite; }
+
+      @keyframes cycleText1 {
+        0%, 28% { opacity: 1; }
+        33%, 100% { opacity: 0; }
+      }
+      @keyframes cycleText2 {
+        0%, 33% { opacity: 0; }
+        38%, 61% { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes cycleText3 {
+        0%, 66% { opacity: 0; }
+        71%, 95% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" class="bg" />
+
+  <g>
+    <path class="wave-1" d="M-100,50 C150,10 350,90 600,40 C850,-10 1050,70 1200,30 L1200,120 L-100,120 Z" />
+    <path class="wave-2" d="M-100,70 C100,110 300,30 550,80 C800,130 1000,40 1200,75 L1200,120 L-100,120 Z" />
+  </g>
+
+  <g text-anchor="middle" dominant-baseline="central">
+    <text x="50%" y="50%" class="typing-text line-1">Hello, my name is Lucas.</text>
+    <text x="50%" y="50%" class="typing-text line-2">I'm a developer and a Data Science student at UFC.</text>
+    <text x="50%" y="50%" class="typing-text line-3">Nice to meet you! 👋</text>
+  </g>
+</svg>
