@@ -52,7 +52,7 @@ and networked applications.
 ## Technical Proficiency & Focus
 
 <div align="center">
-  <img src="./assets/radar-dark.svg" width="460" alt="Technical Focus Radar" />
+  <img src="./assets/radar-dark.svg" width="240" alt="Technical Focus Radar" />
 </div>
 
 ## Technical Toolkit
