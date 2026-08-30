@@ -49,7 +49,15 @@ and networked applications.
 
 **Technologies:** Python · Sockets · Distributed Systems
 
-## Technical Proficiency & Focus
+
+## Areas of Focus
+
+* Data Science: Statistical modeling, probability, inferential methods, and exploratory data analysis.
+* Machine Learning: Model development, evaluation, and application to practical problems.
+* Data Applications: APIs, dashboards, data visualization, and automation.
+* Networks & Infrastructure: Network architecture, communication protocols, Linux, containers, and deployment concepts.
+
+## Technical Proficiency 
 
 <div align="center">
   <img src="./assets/radar-dark.svg" width="240" alt="Technical Focus Radar" />
